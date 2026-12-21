@@ -32,7 +32,7 @@ function WhyChooseUs() {
   return (
     <section className="why-choose-us">
       <div className="section-heading">
-        <p>THE ASTER ADVANTAGE</p>
+        <p>THE Zinc-Tice ADVANTAGE</p>
         <h2>Why Students Choose Us</h2>
         <span>
           More than education — a supportive environment for growth and achievement.

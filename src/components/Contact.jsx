@@ -80,7 +80,7 @@ async function handleSubmit(event) {
             <span>📍</span>
             <div>
               <h4>Our Location</h4>
-              <p>Academy Address,  City</p>
+              <p>Institute Address,  City</p>
             </div>
           </div>
 
@@ -96,7 +96,7 @@ async function handleSubmit(event) {
             <span>✉️</span>
             <div>
               <h4>Email Address</h4>
-              <p>info@asteracademy.example</p>
+              <p>info@Zincticeinst.example</p>
             </div>
           </div>
         </div>
@@ -152,7 +152,7 @@ async function handleSubmit(event) {
           )}
 
           <p className="form-note">
-            Your enquiry will be processed by the academy.
+            Your enquiry will be processed by the institute.
           </p>
         </div>
       </div>

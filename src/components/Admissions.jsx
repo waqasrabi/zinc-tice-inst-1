@@ -8,7 +8,7 @@ function Admissions() {
           <h2>Your Future Begins With the Right Education</h2>
   
           <p>
-            Join Aster Academy and take the next step towards achieving
+            Join Zinc-Tice Institute and take the next step towards achieving
             your academic and professional goals.
           </p>
   

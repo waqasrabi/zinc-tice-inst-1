@@ -3,7 +3,7 @@ function Hero() {
     return (
       <section className="hero" id="home">
         <p className="hero-subtitle">
-          WELCOME TO ASTER ACADEMY
+          WELCOME TO Zinc-Tice Institute
         </p>
   
         <h1>

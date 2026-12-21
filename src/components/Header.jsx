@@ -7,8 +7,8 @@ function Header() {
   return (
     <header className="header">
       <div className="logo">
-        <span>ASTER</span>
-        <small>ACADEMY</small>
+        <span>Zinc-Tice</span>
+        <small>Institute</small>
       </div>
 
       <button
@@ -21,7 +21,7 @@ function Header() {
       <nav className={isMenuOpen ? 'nav-links open' : 'nav-links'}>
   <a href="#home" onClick={() => setIsMenuOpen(false)}>Home</a>
   <a href="#highlights" onClick={() => setIsMenuOpen(false)}>Why Us</a>
-  <a href="#about-academy" onClick={() => setIsMenuOpen(false)}>About</a>
+  <a href="#about-Institute" onClick={() => setIsMenuOpen(false)}>About</a>
   <a href="#courses" onClick={() => setIsMenuOpen(false)}>Courses</a>
   <a href="#admissions" onClick={() => setIsMenuOpen(false)}>Admissions</a>
   <a href="#contact" onClick={() => setIsMenuOpen(false)}>Contact</a>

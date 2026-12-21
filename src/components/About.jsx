@@ -1,22 +1,22 @@
 
 function About() {
     return (
-      <section className="about" id="about-academy">
+      <section className="about" id="about-Institute">
         <div className="about-content">
           <div className="about-image">
             <div className="about-image-overlay">
-              <span>ASTER</span>
+              <span>Zinc-Tice</span>
               <h3>Learning Today.<br />Leading Tomorrow.</h3>
             </div>
           </div>
   
           <div className="about-text">
-            <p className="about-subtitle">ABOUT ASTER ACADEMY</p>
+            <p className="about-subtitle">ABOUT Zinc-Tice Institute</p>
   
             <h2>Empowering Students Through Quality Education</h2>
   
             <p>
-              At Aster Academy, we believe every student has the potential
+              At Zinc-Tice Institute, we believe every student has the potential
               to achieve great things. Our mission is to provide a supportive
               learning environment where knowledge, confidence and creativity
               can grow.
